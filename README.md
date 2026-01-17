@@ -35,4 +35,12 @@ The goal of this project is to predict housing prices based on various features 
    - ##  Installation
 Clone the repository and install dependencies:
 
+# Author
+
+👤 **Kunal Nagarale**
+- Github: (https://github.com/kunalnagarale)
+- Linkedin: www.linkedin.com/in/kunal-nagarale-b880031b6
+- Email: kunalnagarale92@gmail.com
+
+
 
